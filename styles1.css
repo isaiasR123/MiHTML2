@@ -1,0 +1,50 @@
+/* Centrar todo el contenido de la página */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: black;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+
+    
+    background-image: url('Escuela12.jpg'); /* Cambia por tu imagen */
+    background-size: cover;        /* Ajusta la imagen a toda la pantalla */
+    background-repeat: no-repeat;  /* No se repite */
+    background-position: center;   /* Centrada */
+}
+
+
+h1 {
+    color: white; /* Texto claro sobre la imagen */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7); /* Sombra para que se vea sobre cualquier fondo */
+}
+
+/* Opcional: si quieres un fondo semi-transparente detrás del texto */
+.texto-container {
+    background-color: rgba(0,0,0,0.4); /* Fondo negro semitransparente */
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+/* Botones */
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 2px solid white; /* borde blanco */
+    border-radius: 5px;
+    background-color: rgba(0,0,0,0.4); /* mismo estilo semi-transparente que el texto */
+    color: white; 
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7); /* sombra para que resalte */
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: rgba(0,0,0,0.6); /* un poco más oscuro al pasar el mouse */
+}

@@ -1,0 +1,111 @@
+/* ====== estilos generales ====== */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  color: white;
+  padding: 0;
+  margin: 0;
+  font-family: 'Press Start 2P', cursive;
+  background: url('intento1.gif') no-repeat center center fixed;
+  background-size: 100% 100%;
+  background-attachment: fixed;
+  position: relative;
+  z-index: 0;
+}
+
+/* ====== galerías e imágenes ====== */
+img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px white;
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.galeria img {
+  border-radius: 10px;
+  border: 3px solid black;
+  transition: transform 0.3s ease;
+}
+
+.galeria img.selecionada {
+  transform: scale(1.5);
+  z-index: 10;
+}
+
+.galeria1, .galeria2, .tinkercard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.galeria1 img,
+.galeria2 img,
+.tinkercard img {
+  border-radius: 10px;
+  border: 3px solid black;
+}
+
+/* meter */
+meter {
+  width: 300px;
+  height: 30px;
+}
+
+/* ====== título y neón ====== */
+.titulo {
+  text-align: center;
+  padding: 10px 0;
+  color: goldenrod;
+  text-shadow: 0 0 5px goldenrod, 0 0 10px goldenrod, 0 0 20px goldenrod;
+  animation: parpadeo 1s infinite alternate;
+}
+
+@keyframes parpadeo {
+  from { text-shadow: 0 0 5px goldenrod, 0 0 10px goldenrod; }
+  to   { text-shadow: 0 0 10px goldenrod, 0 0 20px goldenrod, 0 0 30px goldenrod; }
+}
+
+/* ====== botones fijos subir/bajar ====== */
+#btnSubir, #btnBajar {
+  position: fixed;
+  right: 20px;
+  padding: 10px 15px;
+  font-size: 20px;
+  border: none;
+  background-color: #ff0000;
+  color: white;
+  cursor: pointer;
+  border-radius: 50%;
+  box-shadow: 0px 0px 10px black;
+  transition: 0.3s;
+}
+
+#btnSubir { bottom: 80px; }
+#btnBajar { bottom: 20px; }
+
+#btnSubir:hover, #btnBajar:hover { background-color: #ff4d4d; }
+
+/* ====== listas y colores de equipo ====== */
+ul { list-style-type: disc; color: white; padding-left: 30px; }
+
+.equipo1 { color: green; }
+.equipo2 { color: purple; }
+.equipo3 { color: aqua; }
+.equipo4 { color: red; }
+
+/* ====== main content ====== */
+#mainContent {
+  width: 100%;
+  max-width: 1200px;
+  margin: 18px auto;
+  padding: 12px;
+  /* opcional: fondo para que contraste con el contenido */
+  background: rgba(0,0,0,0.35);
+  border-radius: 8px;
+}

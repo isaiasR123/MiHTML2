@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casino Slot</title>
+    <link rel="stylesheet" href="casino.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main id="mainContent" class="locked">
+        <section class="casino-wrapper" aria-label="Casino slot">
+            <h2 class="sub">Gira las ruedas. Si sale <strong>777</strong> se desbloquea el contenido.</h2>
+
+            <div class="reels">
+                <div id="reel1" class="reel">7</div>
+                <div id="reel2" class="reel">7</div>
+                <div id="reel3" class="reel">7</div>
+            </div>
+
+            <div class="controls">
+                <button id="spinBtn" class="casino-btn">Girar</button>
+                <button id="resetBtn" class="casino-btn">Reset</button>
+            </div>
+
+            <p class="info">Intentos: <span id="intentos">0</span> · Mejor: <span id="mejor">0</span></p>
+            <p id="mensaje" class="mensaje">¡Suerte!</p>
+
+            <div id="contenido" class="contenido-oculto">
+                <h3>🎉 ¡Has desbloqueado el arcade! 🎉</h3>
+                <p>Aquí va el contenido privado o la redirección que quieras.</p>
+                <button id="irArcade" class="casino-btn">Ir a la página Arcade</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="casino.js"></script>
+</body>
+</html>
